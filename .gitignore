@@ -1,0 +1,16 @@
+# python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# venv
+venv/
+.env
+
+# editors
+.vscode/
+.idea/
+
+# os
+.DS_Store
+Thumbs.db
